@@ -1,0 +1,105 @@
+﻿项目编号,项目名,项目难度,详情链接
+269840050,Asterinas 可靠 OverlayFS 支持,进阶,https://summer.ospp.ac.cn/org/prodetail/269840050?lang=zh&list=pro
+261450008,面向复杂问答的结构感知 GraphRAG 引擎,进阶,https://summer.ospp.ac.cn/org/prodetail/261450008?lang=zh&list=pro
+2659a0104,为 Lookout 实现 RISC-V 上游提交监测与版本收录分析,进阶,https://summer.ospp.ac.cn/org/prodetail/2659a0104?lang=zh&list=pro
+260240023,为 Excelize 添加获取形状支持,进阶,https://summer.ospp.ac.cn/org/prodetail/260240023?lang=zh&list=pro
+262d70089,异构计算仿真系统（支持 OpenRuyi 与 CXL Type-2 GPU）,进阶,https://summer.ospp.ac.cn/org/prodetail/262d70089?lang=zh&list=pro
+262dc0037,为 Libra 版本管理工具增加 AI Memory 功能,进阶,https://summer.ospp.ac.cn/org/prodetail/262dc0037?lang=zh&list=pro
+26d8e0078,基于容器隔离的 Agent Skill 自动化评测平台,进阶,https://summer.ospp.ac.cn/org/prodetail/26d8e0078?lang=zh&list=pro
+266eb0010,LoongSuite Pilot 支持 RISC-V 架构,进阶,https://summer.ospp.ac.cn/org/prodetail/266eb0010?lang=zh&list=pro
+262d70071,优化 QEMU RISC-V User-mode 性能以加速 openRuyi 打包与构建,进阶,https://summer.ospp.ac.cn/org/prodetail/262d70071?lang=zh&list=pro
+2652a0079,为 Easy-Es 引入一套 AI Harness 自动化PR流水线,进阶,https://summer.ospp.ac.cn/org/prodetail/2652a0079?lang=zh&list=pro
+26ec80108,Rust 重构 Graph 工具链,进阶,https://summer.ospp.ac.cn/org/prodetail/26ec80108?lang=zh&list=pro
+265800015,cgroups-rs 架构重构与 v1.0.0 正式版发布,进阶,https://summer.ospp.ac.cn/org/prodetail/265800015?lang=zh&list=pro
+2659a0007,恢复 openRuyi 基础组件的上游测试与构建根适配,基础,https://summer.ospp.ac.cn/org/prodetail/2659a0007?lang=zh&list=pro
+2659a0088,支持 Cargo Workspace 应用包的依赖分析与 spec 初步生成,进阶,https://summer.ospp.ac.cn/org/prodetail/2659a0088?lang=zh&list=pro
+26c520013,vsag 多核高并发检索性能优化,进阶,https://summer.ospp.ac.cn/org/prodetail/26c520013?lang=zh&list=pro
+263b70036,为 OpenCodeReview 实现 ACP 服务端支持,基础,https://summer.ospp.ac.cn/org/prodetail/263b70036?lang=zh&list=pro
+26f420021,基于Agent实现自然语言驱动的数据看板生成与发布,基础,https://summer.ospp.ac.cn/org/prodetail/26f420021?lang=zh&list=pro
+2659a0100,实现源码包上游测试的安装与按需执行,基础,https://summer.ospp.ac.cn/org/prodetail/2659a0100?lang=zh&list=pro
+26c280002,Jeandle Code Buffer 的精确分配机制,进阶,https://summer.ospp.ac.cn/org/prodetail/26c280002?lang=zh&list=pro
+268860053,跨平台 deepin-ports 镜像下载、组装和写入工具,进阶,https://summer.ospp.ac.cn/org/prodetail/268860053?lang=zh&list=pro
+26a190058,面向 RISC-V 的 llama.cpp RVV 算子优化,进阶,https://summer.ospp.ac.cn/org/prodetail/26a190058?lang=zh&list=pro
+26c520033,VSAG中Merge能力支持和性能优化,基础,https://summer.ospp.ac.cn/org/prodetail/26c520033?lang=zh&list=pro
+26a190043,面向RISC-V架构的OpenJDK安全算法优化,进阶,https://summer.ospp.ac.cn/org/prodetail/26a190043?lang=zh&list=pro
+269840048,完善 Asterinas uevent 与 udev coldplug 兼容支持,进阶,https://summer.ospp.ac.cn/org/prodetail/269840048?lang=zh&list=pro
+26a190106,基于成熟度评估的RISC-V基础软件性能分析与优化,进阶,https://summer.ospp.ac.cn/org/prodetail/26a190106?lang=zh&list=pro
+269840049,PMU 驱动与基本 perf 功能支持,进阶,https://summer.ospp.ac.cn/org/prodetail/269840049?lang=zh&list=pro
+262e80019,Dubbo-Go Triple 协议性能分析与优化,进阶,https://summer.ospp.ac.cn/org/prodetail/262e80019?lang=zh&list=pro
+267cc0083,BanyanDB Stream/Trace 向量化查询的端到端执行追踪与瓶颈诊断,进阶,https://summer.ospp.ac.cn/org/prodetail/267cc0083?lang=zh&list=pro
+264db0022,让 AgentSight 扛住生产级流量：eBPF 采集管线的内存与稳定性攻坚,进阶,https://summer.ospp.ac.cn/org/prodetail/264db0022?lang=zh&list=pro
+265800020,Kata DAN CNI：面向 Kubernetes OVN 的无侵入式可扩展网络接入组件,进阶,https://summer.ospp.ac.cn/org/prodetail/265800020?lang=zh&list=pro
+26c520012,vsag GPU 索引构建加速与显存优化,进阶,https://summer.ospp.ac.cn/org/prodetail/26c520012?lang=zh&list=pro
+26b1f0073,基于玻尔兹曼机预测与专用量子计算机调度的 GPU 高优先级 / Spot 任务调度,进阶,https://summer.ospp.ac.cn/org/prodetail/26b1f0073?lang=zh&list=pro
+261760063,RISCV芯片架构上的AGIROS开发环境构建,进阶,https://summer.ospp.ac.cn/org/prodetail/261760063?lang=zh&list=pro
+26a190051,面向数据中心的RISC-V基础软件生态成熟度评估,进阶,https://summer.ospp.ac.cn/org/prodetail/26a190051?lang=zh&list=pro
+26a190039,面向 RISC-V 端侧平台的 ROS 2 具身智能系统开发,进阶,https://summer.ospp.ac.cn/org/prodetail/26a190039?lang=zh&list=pro
+264db0054,为 Lua-LSM 策略执行引入时间与资源约束,进阶,https://summer.ospp.ac.cn/org/prodetail/264db0054?lang=zh&list=pro
+262dc0038,为 Libra 增加操作命令日志,进阶,https://summer.ospp.ac.cn/org/prodetail/262dc0038?lang=zh&list=pro
+267180092,面向openKylin社区基础设施的自动化质量测试平台,进阶,https://summer.ospp.ac.cn/org/prodetail/267180092?lang=zh&list=pro
+26ec80107,基于 Ontogeny 的 HugeGraph 图推理方案,进阶,https://summer.ospp.ac.cn/org/prodetail/26ec80107?lang=zh&list=pro
+2647b0121,从语义到实例：构建全栈智能 vLLM 推理路由体系,进阶,https://summer.ospp.ac.cn/org/prodetail/2647b0121?lang=zh&list=pro
+2647b0097,面向多架构环境的 vLLM Semantic Router 运行支持,进阶,https://summer.ospp.ac.cn/org/prodetail/2647b0097?lang=zh&list=pro
+26fef0099,Mooncake PG 集合通信算法优化,进阶,https://summer.ospp.ac.cn/org/prodetail/26fef0099?lang=zh&list=pro
+2698a0026,KubeEdge-Sedna 异构边缘 AI 模型部署适配与预检工具,进阶,https://summer.ospp.ac.cn/org/prodetail/2698a0026?lang=zh&list=pro
+26a190042,面向 RISC-V 平台的 KubeRay 与 Ray 适配及性能优化,进阶,https://summer.ospp.ac.cn/org/prodetail/26a190042?lang=zh&list=pro
+268860052,完善 deepin-ports next 仓库,进阶,https://summer.ospp.ac.cn/org/prodetail/268860052?lang=zh&list=pro
+267180066,基于openKylin X-Kernel实现RK3588 NPU驱动与边缘AI推理链路,进阶,https://summer.ospp.ac.cn/org/prodetail/267180066?lang=zh&list=pro
+26cf40055,Dubbo Admin Agent 上下文管理实现,进阶,https://summer.ospp.ac.cn/org/prodetail/26cf40055?lang=zh&list=pro
+2622b0074,为客户端实现自定义输出可共用的框架,进阶,https://summer.ospp.ac.cn/org/prodetail/2622b0074?lang=zh&list=pro
+264db0027,为 Lua-LSM 适配 RISC-V 架构与共享字典功能支持,进阶,https://summer.ospp.ac.cn/org/prodetail/264db0027?lang=zh&list=pro
+269840047,实现 Asterinas RISC-V 进程调试能力,进阶,https://summer.ospp.ac.cn/org/prodetail/269840047?lang=zh&list=pro
+2662f0085,Apache ShenYu AI & Agent Gateway Governance 能力增强设计方案,进阶,https://summer.ospp.ac.cn/org/prodetail/2662f0085?lang=zh&list=pro
+264430029,完善 XA 模式多 DB 支持，对齐 Seata Java 实现,进阶,https://summer.ospp.ac.cn/org/prodetail/264430029?lang=zh&list=pro
+26c520034,VSAG支持SAQ量化,进阶,https://summer.ospp.ac.cn/org/prodetail/26c520034?lang=zh&list=pro
+26ab10068,为Nacos运行支持RISC-V64架构，并保留更多架构支持的扩展能力,基础,https://summer.ospp.ac.cn/org/prodetail/26ab10068?lang=zh&list=pro
+267600111,为 Box64 的 RISC-V DynaRec 与解释器实现 AVX-512 支持,进阶,https://summer.ospp.ac.cn/org/prodetail/267600111?lang=zh&list=pro
+267180067,基于大模型与 systemd-coredump 的openKylin Linux 用户态崩溃取证与复现工具,进阶,https://summer.ospp.ac.cn/org/prodetail/267180067?lang=zh&list=pro
+2656e0080,为 Sa-Token 框架接入 hutool-json 序列化组件,基础,https://summer.ospp.ac.cn/org/prodetail/2656e0080?lang=zh&list=pro
+26a190057,面向 RISC-V 的智能体服务聚合和管理平台,进阶,https://summer.ospp.ac.cn/org/prodetail/26a190057?lang=zh&list=pro
+26a190105,面向 RISC-V 平台的 Faiss 向量检索 IME 加速与开源集成,进阶,https://summer.ospp.ac.cn/org/prodetail/26a190105?lang=zh&list=pro
+267bf0030,实现 AReno 原生异步策略训练器,进阶,https://summer.ospp.ac.cn/org/prodetail/267bf0030?lang=zh&list=pro
+26c520035,Vsag的lite版本的实现和优化,进阶,https://summer.ospp.ac.cn/org/prodetail/26c520035?lang=zh&list=pro
+2603c0065,RISC-V 架构固件漏洞挖掘与修复,进阶,https://summer.ospp.ac.cn/org/prodetail/2603c0065?lang=zh&list=pro
+2698a0025,KubeEdge-Ianvs 云边 AI Infra 故障修复智能体基准,进阶,https://summer.ospp.ac.cn/org/prodetail/2698a0025?lang=zh&list=pro
+2662f0084,Apache ShenYu 灰度发布与流量分区能力增强,进阶,https://summer.ospp.ac.cn/org/prodetail/2662f0084?lang=zh&list=pro
+267bf0004,为 AReno 适配一个新的小模型：实现加载、推理、训练与保存流程,进阶,https://summer.ospp.ac.cn/org/prodetail/267bf0004?lang=zh&list=pro
+269840045,星绽 RISC-V KVM 硬件虚拟化支持,进阶,https://summer.ospp.ac.cn/org/prodetail/269840045?lang=zh&list=pro
+26c520014,VSAG支持动态搜索能力,进阶,https://summer.ospp.ac.cn/org/prodetail/26c520014?lang=zh&list=pro
+26a190040,面向 RISC-V 的 oneDNN RVV JIT 算子优化,进阶,https://summer.ospp.ac.cn/org/prodetail/26a190040?lang=zh&list=pro
+265650061,为 Moonyacc 添加“代码生成（code）”后端,进阶,https://summer.ospp.ac.cn/org/prodetail/265650061?lang=zh&list=pro
+26f420017,构建Agent的可溯源的数据分析报告能力,进阶,https://summer.ospp.ac.cn/org/prodetail/26f420017?lang=zh&list=pro
+26ab10082,构建 Nacos Agentic Resource Hub，支持跨 Namespace 的资源共享、发现与复用,进阶,https://summer.ospp.ac.cn/org/prodetail/26ab10082?lang=zh&list=pro
+2603c0077,面向 RustSBI 的 Agent Infra,基础,https://summer.ospp.ac.cn/org/prodetail/2603c0077?lang=zh&list=pro
+26f420016,基于Agent实现财报采集分析与可追溯研究分析,基础,https://summer.ospp.ac.cn/org/prodetail/26f420016?lang=zh&list=pro
+269840044,完善 Asterinas RISC-V 标准启动链：U-Boot 兼容与 Milk-V Megrez 真机验证,进阶,https://summer.ospp.ac.cn/org/prodetail/269840044?lang=zh&list=pro
+261920086,面向 RISC-V 容器启动加速的 EROFS 热文件布局优化,进阶,https://summer.ospp.ac.cn/org/prodetail/261920086?lang=zh&list=pro
+26e3b0005,KWDB支持原生MySQL协议连接,进阶,https://summer.ospp.ac.cn/org/prodetail/26e3b0005?lang=zh&list=pro
+260240024,为 Excelize 添加插入和获取嵌入对象支持,进阶,https://summer.ospp.ac.cn/org/prodetail/260240024?lang=zh&list=pro
+262e80018,Dubbo-go Runtime 与 Dubbo-admin 控制面能力对齐,进阶,https://summer.ospp.ac.cn/org/prodetail/262e80018?lang=zh&list=pro
+26cf40056,增强Dubbo Admin的可观测能力,进阶,https://summer.ospp.ac.cn/org/prodetail/26cf40056?lang=zh&list=pro
+2603c0064,RustSBI Prototyper 固件内特权分离架构设计与实现,进阶,https://summer.ospp.ac.cn/org/prodetail/2603c0064?lang=zh&list=pro
+26fef0098,优化 Mooncake TENT 的多网卡 Slice 调度策略,进阶,https://summer.ospp.ac.cn/org/prodetail/26fef0098?lang=zh&list=pro
+267180093,面向openKylin的多模态智能体自动化测试框架,进阶,https://summer.ospp.ac.cn/org/prodetail/267180093?lang=zh&list=pro
+261760060,基于星闪协议与RISC-V架构的机器人实时通信与控制系统,进阶,https://summer.ospp.ac.cn/org/prodetail/261760060?lang=zh&list=pro
+261760059,Alpha Platform 具身智能仿真平台中三维高斯泼溅与三角网格混合渲染管线的开发,进阶,https://summer.ospp.ac.cn/org/prodetail/261760059?lang=zh&list=pro
+26a190041,Linux/KVM RISC-V Vector 上下文调度优化,进阶,https://summer.ospp.ac.cn/org/prodetail/26a190041?lang=zh&list=pro
+2632c0095,为 GreptimeDB 增加 MySQL 和 PostgreSQL 外部表支持,进阶,https://summer.ospp.ac.cn/org/prodetail/2632c0095?lang=zh&list=pro
+261910070,nydus v3 热升级 failover 功能,进阶,https://summer.ospp.ac.cn/org/prodetail/261910070?lang=zh&list=pro
+2632c0091,为 GreptimeDB 构建成本优化器（CBO）基础设施,进阶,https://summer.ospp.ac.cn/org/prodetail/2632c0091?lang=zh&list=pro
+26b1f0072,基于Kaiwu-PyTorch-Plugin实现均衡传播算法,进阶,https://summer.ospp.ac.cn/org/prodetail/26b1f0072?lang=zh&list=pro
+261760062,基于TravoDDS框架的DDS DataSharing零拷贝与Loaned Messages实现,进阶,https://summer.ospp.ac.cn/org/prodetail/261760062?lang=zh&list=pro
+2656e0081,为 Sa-Token 框架新增 Jackson3 无类型信息 JSON 序列化插件,基础,https://summer.ospp.ac.cn/org/prodetail/2656e0081?lang=zh&list=pro
+26c280001,类型分析结果缓存,进阶,https://summer.ospp.ac.cn/org/prodetail/26c280001?lang=zh&list=pro
+2659a0069,面向 openRuyi 社区协作的 abaci-bot 架构重构与自动化治理能力扩展,进阶,https://summer.ospp.ac.cn/org/prodetail/2659a0069?lang=zh&list=pro
+269f70031,Pixiu xDS 协议兼容性增强与 Admin 动态下发链路重构,进阶,https://summer.ospp.ac.cn/org/prodetail/269f70031?lang=zh&list=pro
+261450009,面向图原生记忆的双时态增量整合与冲突消解研究,进阶,https://summer.ospp.ac.cn/org/prodetail/261450009?lang=zh&list=pro
+26e3b0006,KWDB支持MySQL核心系统视图,基础,https://summer.ospp.ac.cn/org/prodetail/26e3b0006?lang=zh&list=pro
+26c520011,VSAG支持基于随机投影树的高维度向量均匀聚类,进阶,https://summer.ospp.ac.cn/org/prodetail/26c520011?lang=zh&list=pro
+26d8e0076,面向 SkillHub 的 Agent Skill 创建与验证平台,进阶,https://summer.ospp.ac.cn/org/prodetail/26d8e0076?lang=zh&list=pro
+2632c0090,为 GreptimeDB Metasrv 实现基于对象存储的元数据后端与 Leader 选举,进阶,https://summer.ospp.ac.cn/org/prodetail/2632c0090?lang=zh&list=pro
+269f70032,Pixiu Admin 配置模型重构与多协议场景配置化增强,进阶,https://summer.ospp.ac.cn/org/prodetail/269f70032?lang=zh&list=pro
+264430028,完善 AT 模式多 DB 支持，对齐 Seata Java 实现,进阶,https://summer.ospp.ac.cn/org/prodetail/264430028?lang=zh&list=pro
+2672e0087,dragonfly p2p传输支持RDMA,进阶,https://summer.ospp.ac.cn/org/prodetail/2672e0087?lang=zh&list=pro
+267bf0003,为 AReno 增加 OPD 算法支持：接入 On-Policy Distillation 训练流程,基础,https://summer.ospp.ac.cn/org/prodetail/267bf0003?lang=zh&list=pro
+267600103,为 llama.cpp RISC-V 后端实现 MTP（多 Token 预测）推理加速,进阶,https://summer.ospp.ac.cn/org/prodetail/267600103?lang=zh&list=pro
