@@ -1,6 +1,6 @@
 # AI-Learn
 
-**西二在线 · 2026 AI 方向考核**　 /　[Sequoie](https://github.com/Sequoie)　 /　[题目与学习资料](https://github.com/west2-online/learn-AI/tree/main/docs/work-2026/foundation)
+**西二在线 · 2026 AI 方向考核**　 /　[题目与学习资料](https://github.com/west2-online/learn-AI/tree/main/docs/work-2026/foundation)
 
 从四个 Python 命令行练习开始，这里记录了我做数据分析、跑本地模型和写待办清单时用到的代码、数据和实验结果。
 
