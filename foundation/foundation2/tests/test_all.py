@@ -74,7 +74,7 @@ class Inputs(TestCase):
 
     def test_index(self):
         self.assertEqual(
-            len({r["项目编号"] for r in read(DATA / "ospp_index.csv")}), 104
+            len({r["项目编号"] for r in read(DATA.parent / "统计" / "开源之夏" / "项目.csv")}), 104
         )
 
     def test_weather(self):
