@@ -10,7 +10,7 @@
 | [知乎](https://www.zhihu.com/topic/19554298/top-answers) | 已找到 20 个候选问题。旧记录缺标题，未收录 | 登录后核对问题和回答，每题采集 10 条有效回答 |
 | [开源之夏](统计/开源之夏/) | [104 个项目](统计/开源之夏/项目.csv)，含技术标签、项目简述及产出要求 | 104 份申请书已下载，本地保存 |
 | [旗山校区天气](https://open-meteo.com/en/docs/historical-weather-api) | 2024 年共 [8,784 行小时数据](data/weather_hourly.csv)和 [366 行日数据](data/weather_daily.csv) | 已使用 ERA5 模型完成全年数据采集与完整性验证 |
-| 数值练习 | [矩阵、广播、滤镜与 Logistic 曲线](analysis/numeric.py)均可离线运行 | [数值结果](results/numpy.txt) |
+| 数值练习 | [Logistic、矩阵、广播与滤镜](results/Foundation2_Morandi.pdf) | [数值结果](results/numpy.txt) |
 | B-Wiki 加分题 | 暂未收录 | 分页采集还没有联网验证 |
 
 ## 教务通知分析
@@ -23,15 +23,29 @@
 
 标题含“课程调整”的 15 条通知，距离首个放假或停课日的中位数为 5 天。下载量分析以独立链接为单位，405 个有计数附件的中位数为 1,357 次。
 
-## 两个容易忽略的细节
+## 天气数据处理
 
 天气旧表的表头里有两个 `time`，每行却只有一个时间值。[处理脚本](crawlers/weather.py)按上海时区拆分小时和日数据，检查同一天内重复的日值是否一致。导出时把接口的 `cloud_cover` 保存为 `cloud_cover_total`。
 
-图像练习中，灰度图增加饱和度后看不出变化。三个通道原本就相等，和灰度基准的差都是零。给图像加上复古色调后再增强饱和度，就能看出差别。
+## 数值练习与图像处理
 
-![灰度与复古色滤镜对比](results/filters.png)
+[四页图表](results/Foundation2_Morandi.pdf) · [计算代码](analysis/numeric.py) · [绘图代码](analysis/build.py) · [测试](tests/test_numeric.py)
 
-[Logistic 参数对比](results/logistic.png) · [矩阵结果](results/matrix.csv) · [点集距离](results/distance.csv)
+| 练习 | 做法与结果 |
+| --- | --- |
+| [Logistic 函数](results/logistic.png) | 用同一条标准曲线作对照，分别改变 L、k 和 x₀，观察上限、增长速率和中点的变化。 |
+| [矩阵操作](results/matrix.png) | 从 10 × 10 矩阵取中心 4 × 4 切片，把大于 75 的元素置零。转为浮点数后原地乘 0.8，最大值为 60，零基索引为 (7, 5)。 |
+| [广播与距离](results/distance.png) | 通过广播计算 5 × 8 个欧氏距离，取每行最小值。随机种子为 2026 时，B5 和 B7 到 A 组的最短距离小于 20。 |
+| [图像处理 Bonus](results/filters.png) | 将灰度数组扩展为 RGB，用矩阵乘法生成复古色，再比较饱和度增强效果，并通过切片在两侧各生成 20 像素渐变。 |
+
+四张图采用雾蓝、灰绿和豆沙色。滤镜对照保留计算得到的像素值。灰度图的三个通道相等，增强饱和度没有明显变化，转为复古色后差异就能看出来。
+
+在 Foundation 2 目录运行以下命令，检查计算结果并重新生成图表。
+
+```bash
+python -m unittest tests.test_numeric -v
+python -m analysis.build
+```
 
 ## 离线复现
 
