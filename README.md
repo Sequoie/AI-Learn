@@ -7,7 +7,7 @@
 | 作业 | 内容 | 直接查看 |
 | :--- | :--- | :--- |
 | [01　Python 基础](foundation/foundation1/) | 自动对战、校园剧情、宝可梦对战、宠物商店 | [启动菜单](foundation/foundation1/run.py) · [学习笔记](foundation/foundation1/Document.md) |
-| [02　数据采集与分析](foundation/foundation2/) | **阶段成果** · 教务通知分析、天气数据、开源之夏索引、NumPy 练习 | [分析笔记本](foundation/foundation2/FZU_Analysis_2026.ipynb) · [结果图表](foundation/foundation2/统计/FZU/分析结果/) |
+| [02　数据采集与分析](foundation/foundation2/) | **阶段成果** · 教务通知分析、天气数据、开源之夏项目采集、NumPy 练习 | [分析笔记本](foundation/foundation2/FZU_Analysis_2026.ipynb) · [结果图表](foundation/foundation2/统计/FZU/分析结果/) |
 | [03　大模型与应用](foundation/foundation3/) | DeepSeek 问答、三个本地模型实验、Memento 待办清单 | [问答记录](foundation/foundation3/task1/) · [实验报告](foundation/foundation3/task2/) · [应用](foundation/foundation3/task4/) |
 
 ## 教务通知的发布高峰
@@ -16,7 +16,7 @@
 
 ![逐月通知发布量](foundation/foundation2/统计/FZU/分析结果/图02_逐月通知发布量（条）.png)
 
-知乎还缺 20 个问题各 10 条有效回答，开源之夏只整理了 104 个项目的索引，详情字段和接口采集还没完成。[各题进度和数据来源](foundation/foundation2/README.md)
+开源之夏共采集 [104 个项目](foundation/foundation2/统计/开源之夏/)，申请书已全部下载。知乎回答仍在整理。[各题进度和数据来源](foundation/foundation2/README.md)
 
 ## 「就在今天！」说的是赢了还是输了？
 

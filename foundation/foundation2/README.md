@@ -8,7 +8,7 @@
 | --- | --- | --- |
 | [福大教务](统计/FZU/) | 520 条发布、516 个事件、410 个独立附件和 9 张图 | 5 个直链没有计数，105 个受限链接未纳入样本 |
 | [知乎](https://www.zhihu.com/topic/19554298/top-answers) | 已找到 20 个候选问题。旧记录缺标题，未收录 | 登录后核对问题和回答，每题采集 10 条有效回答 |
-| [开源之夏](https://summer.ospp.ac.cn/org/projectlist) | [经典模式项目索引](data/ospp_index.csv)有 104 个不同编号，包含名称、难度和详情链接 | 验证分页接口，补技术标签、项目简述和预期产出 |
+| [开源之夏](统计/开源之夏/) | [104 个项目](统计/开源之夏/项目.csv)，含技术标签、项目简述及产出要求 | 104 份申请书已下载，本地保存 |
 | [旗山校区天气](https://open-meteo.com/en/docs/historical-weather-api) | 2024 年共 [8,784 行小时数据](data/weather_hourly.csv)和 [366 行日数据](data/weather_daily.csv) | 已核对旧表和模拟请求，新版脚本还没在线复跑 |
 | 数值练习 | [矩阵、广播、滤镜与 Logistic 曲线](analysis/numeric.py)均可离线运行 | [数值结果](results/numpy.txt) |
 | B-Wiki 加分题 | 暂未收录 | 分页采集还没有联网验证 |
