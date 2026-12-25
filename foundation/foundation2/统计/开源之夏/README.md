@@ -20,6 +20,8 @@ python -m unittest tests.test_ospp tests.test_ospp_proposals -v
 
 [项目测试](../../tests/test_ospp.py) · [申请书测试](../../tests/test_ospp_proposals.py)
 
-## 重新采集前
+## 离线核验与续采
 
-当前版本的 `crawlers/ospp.py` 启动时仍读取旧索引 `data/ospp_index.csv`，仓库只保留了新版项目明细。直接运行该脚本的命令行入口会因缺少旧索引而中断。查看现有数据和运行上面的两组测试不依赖旧索引。
+从 Foundation 2 目录运行 `python -m crawlers.ospp check`。该命令读取本地项目表和进度或核验记录，统计唯一编号及必需字段，不访问网站，也不验证本地 PDF。
+
+需要访问网站时，先安装项目依赖并准备 Chrome。用 `python -m crawlers.ospp trial` 试采，用 `python -m crawlers.ospp collect` 采集或续跑。首次运行可以没有项目表；续采时从 `统计/开源之夏/项目.csv` 读取已有编号，按当前接口列表跳过完整记录并补齐缺项。

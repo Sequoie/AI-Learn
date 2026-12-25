@@ -34,6 +34,35 @@ class TestOSPP(TestCase):
         p.start()
         self.addCleanup(p.stop)
 
+    @patch.object(o, "collect")
+    def test_start_without_project_table(self, collect):
+        for action in ("trial", "collect"):
+            with patch("sys.argv", ["ospp", action]):
+                o.main()
+            collect.assert_called_with(action == "trial", set())
+
+    @patch.object(o, "collect")
+    def test_start_with_current_table(self, collect):
+        o.write(o.OUT / "项目.csv", [{"项目编号": "2659a0101"}])
+        with patch("sys.argv", ["ospp", "collect"]):
+            o.main()
+        collect.assert_called_once_with(False, {"2659a0101"})
+
+    @patch.object(o, "report")
+    def test_check_with_snapshot(self, report):
+        rows = [{"项目编号": "2659a0101"}]
+        o.write(o.OUT / "项目.csv", rows)
+        o.write(o.OUT / "核验.csv", [{"接口总数": 1}])
+        with patch("sys.argv", ["ospp", "check"]):
+            o.main()
+        report.assert_called_once_with(rows, set(), 1)
+
+    @patch.object(o, "pdf")
+    def test_pdf_without_index(self, pdf):
+        with patch("sys.argv", ["ospp", "pdf"]):
+            o.main()
+        pdf.assert_called_once_with()
+
     def test_nested(self):
         self.assertEqual(o.listing(page(1)), ([project(1)], 4))
 

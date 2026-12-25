@@ -1,6 +1,6 @@
 # Memento · 本地待办清单
 
-[返回 Foundation 3](../README.md) · [接口文档](docs/API.md) · [开发反思](docs/Reflection.md)
+[返回 Foundation 3](../README.md) · [接口文档](docs/API.md) · [开发过程与验证](docs/Development.md) · [开发反思](docs/Reflection.md)
 
 ![Memento 山景插画](frontend/landscape.svg)
 

@@ -15,7 +15,6 @@ from .common import read, write
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "统计/开源之夏"
-INDEX = ROOT / "data/ospp_index.csv"
 SITE = "https://summer.ospp.ac.cn"
 LIST = SITE + "/org/projectlist"
 FIELDS = {
@@ -412,9 +411,8 @@ def report(rows, known, total):
     print(
         f"接口总数 {total or '未知'}，已保存 {len(rows)}，不同编号 {len(codes)}，六项齐全 {n}，申请书链接 {sum(bool(r.get('申请书链接')) for r in rows)}"
     )
-    print(
-        f"旧索引 {len(known)} 个，已匹配 {len(known & codes)} 个，索引外 {len(codes - known)} 个"
-    )
+    if known:
+        print(f"采集前已有 {len(known)} 个编号，本次结果新增 {len(codes - known)} 个")
     return bool(total and total == len(codes) == len(rows) == n)
 
 
@@ -556,7 +554,6 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("action", choices=["trial", "collect", "check", "pdf"])
     action = parser.parse_args().action
-    known = {r["项目编号"] for r in read(INDEX)}
     OUT.mkdir(parents=True, exist_ok=True)
     print("保存目录", OUT)
     if action == "check":
@@ -564,12 +561,14 @@ def main():
         print("已尝试但待补", len(load_rows(OUT / "待补.csv")), "条")
         report(
             load_rows(OUT / "项目.csv"),
-            known,
+            set(),
             int(verified[0]["接口总数"]) if verified else None,
         )
     elif action == "pdf":
         pdf()
     else:
+        # 首次采集没有项目表，直接从当前列表选择示例项目。
+        known = {r["项目编号"] for r in load_rows(OUT / "项目.csv") if r.get("项目编号")}
         collect(action == "trial", known)
 
 

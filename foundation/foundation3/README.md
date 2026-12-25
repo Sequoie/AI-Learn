@@ -28,4 +28,6 @@ Memento 是独立的待办应用。它用接口测试检查空标题、翻页、
 
 ## 材料范围
 
-本地实验保留了九个代码单元的输出。运行截图仍待补充。Memento 已有开发反思，尚未附完整开发对话或分享链接。
+Notebook 保留了九个代码单元的输出。可直接查看 JupyterLab 中的[情绪分类](task2/classification_output.png)、[中文填空](task2/bert_output.png)和[指令跟随](task2/qwen_output.png)截图。
+
+Memento 的[开发记录](task4/docs/Development.md)整理了实现、联调和六组测试。原始开发对话未找回，尚缺作业要求的对话链接或完整导出。
