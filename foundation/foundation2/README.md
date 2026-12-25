@@ -1,29 +1,27 @@
 # Foundation 2 · 数据采集与分析
 
-[返回首页](../../README.md) · [题目](https://github.com/west2-online/learn-AI/blob/main/docs/work-2026/foundation/foundation2.md) · [教务分析 Notebook](FZU_Analysis.ipynb)
+[返回首页](../../README.md) · [题目](https://github.com/west2-online/learn-AI/blob/main/docs/work-2026/foundation/foundation2.md) · [教务分析 Notebook](FZU_Analysis_2026.ipynb)
 
 ## 进度与缺项
 
 | 题目 | 这次保留的结果 | 还要补的部分 |
 | --- | --- | --- |
-| [福大教务](https://jwch.fzu.edu.cn/jxtz.htm) | [历史表](data/fzu_history.csv)有 840 个不同的详情链接，838 条带日期，22 条有调课摘要 | 旧正文被截断，需要重新抓取至少 500 条完整正文，核对实际发布部门，补齐附件下载次数 |
+| [福大教务](统计/FZU/) | 520 条发布、516 个事件、410 个独立附件和 9 张图 | 5 个直链没有计数，105 个受限链接未纳入样本 |
 | [知乎](https://www.zhihu.com/topic/19554298/top-answers) | 已找到 20 个候选问题。旧记录缺标题，未收录 | 登录后核对问题和回答，每题采集 10 条有效回答 |
 | [开源之夏](https://summer.ospp.ac.cn/org/projectlist) | [经典模式项目索引](data/ospp_index.csv)有 104 个不同编号，包含名称、难度和详情链接 | 验证分页接口，补技术标签、项目简述和预期产出 |
 | [旗山校区天气](https://open-meteo.com/en/docs/historical-weather-api) | 2024 年共 [8,784 行小时数据](data/weather_hourly.csv)和 [366 行日数据](data/weather_daily.csv) | 已核对旧表和模拟请求，新版脚本还没在线复跑 |
 | 数值练习 | [矩阵、广播、滤镜与 Logistic 曲线](analysis/numeric.py)均可离线运行 | [数值结果](results/numpy.txt) |
 | B-Wiki 加分题 | 暂未收录 | 分页采集还没有联网验证 |
 
-## 教务通知集中在哪几天？
+## 教务通知分析
 
-按详情链接去重后，同一事件在不同栏目各发一次会算两条。缺日期的两条只参与栏目统计。样本中，**2022 年 7 月 9 日**的通知最多，共 8 条。按自然月合并各年数据，9 月有 111 条，5 月有 110 条，只差一条。
+[Notebook](FZU_Analysis_2026.ipynb) · [公开数据](统计/FZU/公开数据/) · [调课明细](统计/FZU/公开数据/课程调整.csv) · [统计表和图](统计/FZU/分析结果/) · [离线网页版](FZU_Report.html)
 
-![通知发布的时间分布](results/peaks.png)
+9 月共 89 条，三年里每年都是发布高峰。教学运行和教研教改各贡献 20 条，但这只占教学运行全部记录的 10.3%，在教研教改则占 48.8%。
 
-[按星期统计](results/weekday.csv)时，我把区间内没有发布记录的日期也算进了分母。周一到周五共 1,030 天、750 条，平均每天 0.73 条。周末共 412 天、88 条，平均每天 0.21 条。这里没有校正法定调休，历史表也可能漏采。
+![各部门逐月发布份额](统计/FZU/分析结果/图09_各部门发布量在一年中的分布.png)
 
-- [调课明细](results/course_changes.csv)只匹配标题中的「课程调整」，只写了「停课」的通知不会被选中。
-- [栏目统计](results/departments.csv)按链接中的栏目编号归类，不能据此确定每篇通知的实际署名。
-- [附件表](results/attachments.csv)里的 19 个条目都缺下载次数。填成 0 会把「没有取到数据」误读成「无人下载」，所以暂时不做部门排名。
+标题含“课程调整”的 15 条通知，距离首个放假或停课日的中位数为 5 天。下载量分析以独立链接为单位，405 个有计数附件的中位数为 1,357 次。
 
 ## 两个容易忽略的细节
 
@@ -37,14 +35,18 @@
 
 ## 离线复现
 
-从本目录运行。安装依赖后，第一条 Python 模块命令会重新生成 Notebook、图表和统计表，测试使用本地文件和模拟响应。
+从本目录启动 JupyterLab，按顺序运行全部单元格即可用公开表重建 9 张图。离线测试使用本地数据和模拟响应。旧版 [840 条历史链接分析](FZU_Analysis.ipynb) 及其 results 目录单独保留。
 
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
-python -m analysis.build
 python -m unittest discover -v
+python -m jupyterlab FZU_Analysis_2026.ipynb
 ```
 
 需要重新请求 Open-Meteo 时，单独运行 `python -m crawlers.weather`。成功后会更新两张天气表，复查旧数据时可以跳过这一步。
+
+## 教务处采集
+
+[试跑步骤和字段说明](统计/FZU/README.md) · [采集脚本](crawlers/fzu.py) · [离线测试](tests/test_fzu.py)
