@@ -35,7 +35,7 @@
 
 ## 离线复现
 
-从本目录启动 JupyterLab，按顺序运行全部单元格即可用公开表重建 9 张图。离线测试使用本地数据和模拟响应。旧版 [840 条历史链接分析](FZU_Analysis.ipynb) 及其 results 目录单独保留。
+从本目录启动 JupyterLab，按顺序运行全部单元格即可用公开表重建 9 张图。离线测试使用本地数据和模拟响应。数值练习可单独执行 `python -m analysis.build`，结果保存在 `results/`。
 
 ```bash
 python3 -m venv .venv

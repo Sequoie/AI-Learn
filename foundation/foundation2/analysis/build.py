@@ -1,13 +1,6 @@
-"""在本地解释器执行 Notebook 的每个代码单元，保留实际输出和 PNG。"""
+"""生成 NumPy 练习的矩阵、距离表和图像。"""
 
 from pathlib import Path
-import re
-import io
-import os
-import contextlib
-import base64
-import nbformat as nb
-from unittest.mock import patch
 from .numeric import sample, matrix, logistic, filters
 import numpy as np
 import matplotlib
@@ -15,73 +8,21 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
-ROOT = Path(__file__).resolve().parents[1]
-
-
-def notebook():
-    import IPython.display
-
-    source = (ROOT / "analysis/report.py").read_text(encoding="utf8")
-    doc = nb.v4.new_notebook(
-        metadata={
-            "kernelspec": {
-                "name": "python3",
-                "display_name": "Python 3",
-                "language": "python",
-            }
-        }
-    )
-    env = {}
-    n = 0
-    for part in re.split(r"^# %%", source, flags=re.M)[1:]:
-        if part.startswith(" md"):
-            md = "\n".join(
-                line.removeprefix("#").lstrip() for line in part.splitlines()[1:]
-            ).strip()
-            doc.cells.append(
-                nb.v4.new_markdown_cell(("# " if not doc.cells else "## ") + md)
-            )
-            continue
-        n += 1
-        cell = nb.v4.new_code_cell(part.strip(), execution_count=n)
-        log = io.StringIO()
-
-        def flush():
-            if log.tell():
-                cell.outputs.append(
-                    nb.v4.new_output("stream", name="stdout", text=log.getvalue())
-                )
-                log.seek(0)
-                log.truncate()
-
-        def show(image):
-            flush()
-            cell.outputs.append(
-                nb.v4.new_output(
-                    "display_data",
-                    data={
-                        "image/png": base64.b64encode(image.data).decode(),
-                        "text/plain": "分析图表",
-                    },
-                    metadata={"image/png": {"width": 860}},
-                )
-            )
-
-        with (
-            contextlib.redirect_stdout(log),
-            patch.object(IPython.display, "display", show),
-        ):
-            exec(cell.source, env)
-        flush()
-        doc.cells.append(cell)
-    nb.validate(doc)
-    nb.write(doc, ROOT / "FZU_Analysis.ipynb")
-
 
 def run():
-    os.chdir(ROOT)
-    notebook()
-    out = ROOT / "results"
+    out = Path(__file__).resolve().parents[1] / "results"
+    out.mkdir(exist_ok=True)
+    fonts = {font.name for font in matplotlib.font_manager.fontManager.ttflist}
+    for font in (
+        "Hiragino Sans GB",
+        "Microsoft YaHei",
+        "Noto Sans CJK SC",
+        "SimHei",
+        "Arial Unicode MS",
+    ):
+        if font in fonts:
+            plt.rcParams.update({"font.family": font, "axes.unicode_minus": False})
+            break
     center, m, maximum, pos = matrix()
     a, b, d, mins, ids = sample()
     np.savetxt(out / "distance.csv", d, delimiter=",", fmt="%.6f")
@@ -126,7 +67,7 @@ def run():
         ax.axis("off")
     fig.savefig(out / "filters.png", dpi=150, bbox_inches="tight")
     plt.close(fig)
-    print("已生成 Notebook、统计表与图像。")
+    print("已生成数值练习的统计表与图像。")
 
 
 if __name__ == "__main__":

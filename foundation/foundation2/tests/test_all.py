@@ -38,9 +38,16 @@ class Analysis(TestCase):
         self.assertEqual(logistic(2, L=2, x0=2), 1)
 
     def test_notebook(self):
-        nb = json.loads((DATA.parent / "FZU_Analysis.ipynb").read_text(encoding="utf8"))
+        nb = json.loads(
+            (DATA.parent / "FZU_Analysis_2026.ipynb").read_text(encoding="utf8")
+        )
         self.assertEqual(
-            sum(c["cell_type"] == "code" and bool(c["outputs"]) for c in nb["cells"]), 6
+            sum(
+                "image/png" in o.get("data", {})
+                for c in nb["cells"]
+                for o in c.get("outputs", [])
+            ),
+            9,
         )
         self.assertFalse(
             any(
@@ -52,11 +59,18 @@ class Analysis(TestCase):
 
 
 class Inputs(TestCase):
-    def test_snapshot(self):
-        rows = read(DATA / "fzu_history.csv")
-        self.assertEqual(len({r["详情链接"] for r in rows}), 840)
-        self.assertEqual(sum(bool(r["调课摘要"]) for r in rows), 22)
-        self.assertEqual(sum(bool(r["日期"]) for r in rows), 838)
+    def test_fzu_public_data(self):
+        folder = DATA.parent / "统计" / "FZU" / "公开数据"
+        rows = read(folder / "教学通知.csv")
+        self.assertEqual(len(rows), 520)
+        self.assertEqual(len({r["详情链接"] for r in rows}), 520)
+        self.assertEqual(len({r["事件主链接"] for r in rows}), 516)
+        changes = read(folder / "课程调整.csv")
+        self.assertEqual(len(changes), 15)
+        self.assertTrue(all(r["正文"] and "课程调整" in r["标题"] for r in changes))
+        files = read(folder / "独立附件.csv")
+        self.assertEqual(len({r["链接"] for r in files}), 410)
+        self.assertEqual(sum(bool(r["下载次数"]) for r in files), 405)
 
     def test_index(self):
         self.assertEqual(
