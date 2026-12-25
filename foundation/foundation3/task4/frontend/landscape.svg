@@ -1,18 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 190">
-<defs>
-<linearGradient id="sky"><stop stop-color="#e6ecd6"/><stop offset="1" stop-color="#cde3d8"/></linearGradient>
-<linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffc469"/><stop offset="1" stop-color="#f39b52"/></linearGradient>
-<path id="pine" d="M0 0l-5 12h3l-7 12h5l-9 15h11v9h4v-9h11L4 24h5L2 12h3Z"/>
-</defs>
-<path fill="url(#sky)" d="M0 0h560v190H0z"/>
-<circle cx="351" cy="68" r="44" fill="url(#sun)"/>
-<path d="M232 52q5-12 20-8 12-25 35-4 15-3 20 12M394 77q7-13 19-10 17-21 33 1 17-1 21 9" fill="#fff9e1"/>
-<path fill="#a4c7ad" d="M65 190Q200 80 252 98T391 85T560 56V190Z"/>
-<path fill="#74a78a" d="M150 190Q204 138 280 139T431 96T560 66V190Z"/>
-<path fill="#427e68" d="M46 190Q155 103 250 143T442 190Z"/>
-<path fill="#ecf4d6" d="M211 190q33-14 73-17t36-12q-3-5-44-8t47-14q-55 9-20 11 99 8 32 21l-69 19z"/>
-<g fill="#235947"><path d="M285 190Q371 180 439 142T560 115V190Z"/>
-<use href="#pine" transform="translate(470 85) scale(1.25)"/><use href="#pine" transform="translate(441 112) scale(.9)"/><use href="#pine" transform="translate(392 140) scale(.65)"/></g>
-<g fill="#143f37"><path d="M368 190Q490 131 560 143V190Z"/><use href="#pine" transform="translate(515 62) scale(2.2)"/><use href="#pine" transform="translate(549 81) scale(1.8)"/><use href="#pine" transform="translate(477 124)"/></g>
-<path d="M158 72q7-2 12 5 2-7 11-8m-45-12q5 0 8 4 2-5 8-6m33-13q5 0 8 4 2-5 8-6" fill="none" stroke="#315e50" stroke-width="2" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 560 190" role="img" aria-labelledby="label">
+  <title id="label">浅霞映照下的远山、湖面和松林</title>
+  <defs>
+    <linearGradient id="sky"><stop stop-color="#f3eee6"/><stop offset=".55" stop-color="#f2e6dc"/><stop offset="1" stop-color="#d8e3e0"/></linearGradient>
+    <linearGradient id="mist"><stop offset=".54" stop-color="#f3eee6"/><stop offset="1" stop-color="#f3eee6" stop-opacity="0"/></linearGradient>
+    <linearGradient id="water" x2="0" y2="1"><stop stop-color="#e5e5d9"/><stop offset="1" stop-color="#acc4c6"/></linearGradient>
+    <path id="fir" d="M0 0 -4 12 -1 11 -8 21 -3 20 -11 32 -5 30 -13 42 -2 41 -2 49 2 49 2 41 13 42 5 30 11 32 3 20 8 21 1 11 4 12Z"/>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h560v190H0z"/>
+  <circle cx="354" cy="66" r="40" fill="#d49a8a"/>
+  <g fill="#fffaf2" opacity=".84"><path d="M185 58q10-10 20-6 11-22 32-6 16-3 23 9l30 3Z"/><path d="M363 49q8-5 21-4 13-17 32 0 16-3 25 4Z"/></g>
+  <path fill="#c2d0ca" d="M62 142Q141 114 212 85T319 88Q362 106 415 66T502 60L560 31V189H62Z"/>
+  <path fill="#95afb4" d="M130 130L224 98Q254 85 312 115Q352 120 396 96T475 87L560 53V166H130Z"/>
+  <path fill="#77968b" d="M94 157Q233 77 307 120Q339 133 409 115T560 87V190H94Z"/>
+  <path fill="url(#water)" d="M178 133H506V190H75Z"/>
+  <path fill="#fff8eb" d="M290 137h93l-76 3zM309 146h63l-58 2zM265 158h91l-75 3zM299 169h36l-31 1z"/>
+  <path fill="#58788a" d="M67 175Q178 124 262 148L184 164 309 190H67Z"/>
+  <g fill="#526f69"><path d="M304 190Q396 155 445 139T560 110V190Z"/><use xlink:href="#fir" transform="translate(420 119) scale(.63)"/><use xlink:href="#fir" transform="translate(449 94) scale(.95)"/><use xlink:href="#fir" transform="translate(468 108) scale(.72)"/></g>
+  <g fill="#374f59"><path d="M368 190Q465 153 560 139V190Z"/><use xlink:href="#fir" transform="translate(512 61) scale(2.1)"/><use xlink:href="#fir" transform="translate(548 93) scale(1.4)"/><use xlink:href="#fir" transform="translate(486 119) scale(.95)"/></g>
+  <path d="M0 0h260v190H0z" fill="url(#mist)"/>
+  <path d="M260 38q5-1 10 5 4-7 11-8m7 18q4-1 7 3 4-5 8-5" fill="none" stroke="#506f89" stroke-width="1.8" stroke-linecap="round"/>
 </svg>

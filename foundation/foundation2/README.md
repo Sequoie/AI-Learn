@@ -1,66 +1,51 @@
 # Foundation 2 · 数据采集与分析
 
-[返回首页](../../README.md) · [题目](https://github.com/west2-online/learn-AI/blob/main/docs/work-2026/foundation/foundation2.md) · [教务分析 Notebook](FZU_Analysis_2026.ipynb)
+[仓库首页](../../README.md) · [作业要求](https://github.com/west2-online/learn-AI/blob/main/docs/work-2026/foundation/foundation2.md) · [教务分析 Notebook](FZU_Analysis_2026.ipynb) · [数值练习图集](results/Foundation2_Morandi.pdf)
 
-## 进度与缺项
+## 数据集与范围
 
-| 题目 | 这次保留的结果 | 还要补的部分 |
+| 数据来源 | 仓库里的结果 | 阅读时需要注意 |
 | --- | --- | --- |
-| [福大教务](统计/FZU/) | 520 条发布、516 个事件、410 个独立附件和 9 张图 | 5 个直链没有计数，105 个受限链接未纳入样本 |
-| [知乎](https://www.zhihu.com/topic/19554298/top-answers) | 已找到 20 个候选问题。旧记录缺标题，未收录 | 登录后核对问题和回答，每题采集 10 条有效回答 |
-| [开源之夏](统计/开源之夏/) | [104 个项目](统计/开源之夏/项目.csv)，含技术标签、项目简述及产出要求 | 104 份申请书已下载，本地保存 |
-| [旗山校区天气](https://open-meteo.com/en/docs/historical-weather-api) | 2024 年共 [8,784 行小时数据](data/weather_hourly.csv)和 [366 行日数据](data/weather_daily.csv) | 已使用 ERA5 模型完成全年数据采集与完整性验证 |
-| 数值练习 | [Logistic、矩阵、广播与滤镜](results/Foundation2_Morandi.pdf) | [数值结果](results/numpy.txt) |
-| B-Wiki 加分题 | 暂未收录 | 分页采集还没有联网验证 |
+| [福大教务处](统计/FZU/) | 520 条发布记录，合并为 516 个事件，另有 410 个独立附件。 | 105 个受限链接未纳入样本。5 个附件没有下载计数。 |
+| [开源之夏](统计/开源之夏/) | [104 个经典模式项目](统计/开源之夏/项目.csv)，每个项目都包含技术标签、简述和产出要求。 | 104 份申请书均通过格式检查，PDF 只保存在本地。 |
+| [Open-Meteo](crawlers/weather.py) | 旗山校区 2024 年的 [8,784 条小时记录](data/weather_hourly.csv) 和 [366 条日记录](data/weather_daily.csv)。 | 采用 ERA5 再分析数据，按上海时区划分日期。 |
 
-## 教务通知分析
+知乎已找到 20 个候选问题，每题 10 条有效回答仍待核验。B-Wiki 和历年培养方案两项加分题尚未收录。
 
-[Notebook](FZU_Analysis_2026.ipynb) · [公开数据](统计/FZU/公开数据/) · [调课明细](统计/FZU/公开数据/课程调整.csv) · [统计表和图](统计/FZU/分析结果/) · [离线网页版](FZU_Report.html)
+## 教务通知怎样统计
 
-9 月共 89 条，三年里每年都是发布高峰。教学运行和教研教改各贡献 20 条，但这只占教学运行全部记录的 10.3%，在教研教改则占 48.8%。
+一次发布对应一条记录，同一事项可能在多个栏目发布。分析发布频率时保留全部记录，统计独立事件时合并重复项。附件按链接去重，只用有计数的 405 个附件计算下载量，中位数为 1,357 次。
+
+三个年度的 9 月合计发布 89 条通知。“教学运行”和“教研教改”各发布 20 条，但分别只占各自全部通知的 10.3% 和 48.8%。按部门内部占比比较，能看出后者的发布时间更集中。
 
 ![各部门逐月发布份额](统计/FZU/分析结果/图09_各部门发布量在一年中的分布.png)
 
-标题含“课程调整”的 15 条通知，距离首个放假或停课日的中位数为 5 天。下载量分析以独立链接为单位，405 个有计数附件的中位数为 1,357 次。
+在 15 条标题含“课程调整”的通知中，发布日期距首个放假或停课日的中位数为 5 天。[查看调课明细](统计/FZU/公开数据/课程调整.csv)
 
-## 天气数据处理
-
-天气旧表的表头里有两个 `time`，每行却只有一个时间值。[处理脚本](crawlers/weather.py)按上海时区拆分小时和日数据，检查同一天内重复的日值是否一致。导出时把接口的 `cloud_cover` 保存为 `cloud_cover_total`。
+[采集说明](统计/FZU/README.md) · [公开数据](统计/FZU/公开数据/) · [统计表与九张图](统计/FZU/分析结果/) · [离线报告](FZU_Report.html)
 
 ## 数值练习与图像处理
 
-[四页图表](results/Foundation2_Morandi.pdf) · [计算代码](analysis/numeric.py) · [绘图代码](analysis/build.py) · [测试](tests/test_numeric.py)
-
-| 练习 | 做法与结果 |
+| 练习 | 如何验证结果 |
 | --- | --- |
-| [Logistic 函数](results/logistic.png) | 用同一条标准曲线作对照，分别改变 L、k 和 x₀，观察上限、增长速率和中点的变化。 |
-| [矩阵操作](results/matrix.png) | 从 10 × 10 矩阵取中心 4 × 4 切片，把大于 75 的元素置零。转为浮点数后原地乘 0.8，最大值为 60，零基索引为 (7, 5)。 |
-| [广播与距离](results/distance.png) | 通过广播计算 5 × 8 个欧氏距离，取每行最小值。随机种子为 2026 时，B5 和 B7 到 A 组的最短距离小于 20。 |
-| [图像处理 Bonus](results/filters.png) | 将灰度数组扩展为 RGB，用矩阵乘法生成复古色，再比较饱和度增强效果，并通过切片在两侧各生成 20 像素渐变。 |
+| [Logistic 函数](results/logistic.png) | 用同一条标准曲线作参照，每次只改变 L、k 或 x₀，比较上限、陡峭程度和中点位置。 |
+| [矩阵切片与缩放](results/matrix.png) | 复制中心 4 × 4 子矩阵，将大于 75 的元素置零。转为浮点型后原地乘以 0.8，最大值为 60，零基索引为 (7, 5)。 |
+| [广播与距离](results/distance.png) | 计算 5 × 8 个点对的欧氏距离。随机种子为 2026 时，B5 和 B7 到 A 组的最短距离小于 20。B3 和 B4 坐标相同，所以两列距离相同。 |
+| [图像处理](results/filters.png) | 灰度图的三个通道相等，增强饱和度后像素不变。先应用复古滤镜再增强，色彩差异就能看出来。左右渐变各占 20 像素。 |
 
-四张图采用雾蓝、灰绿和豆沙色。滤镜对照保留计算得到的像素值。灰度图的三个通道相等，增强饱和度没有明显变化，转为复古色后差异就能看出来。
+[计算代码](analysis/numeric.py) · [绘图代码](analysis/build.py) · [矩阵](results/matrix.csv) · [距离表](results/distance.csv) · [数值输出](results/numpy.txt)
 
-在 Foundation 2 目录运行以下命令，检查计算结果并重新生成图表。
+## 怎样复现
 
-```bash
-python -m unittest tests.test_numeric -v
-python -m analysis.build
-```
-
-## 离线复现
-
-从本目录启动 JupyterLab，按顺序运行全部单元格即可用公开表重建 9 张图。离线测试使用本地数据和模拟响应。数值练习可单独执行 `python -m analysis.build`，结果保存在 `results/`。
+在本目录创建环境。下面的测试和绘图使用已有数据，无需重新采集。
 
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
-python -m unittest discover -v
-python -m jupyterlab FZU_Analysis_2026.ipynb
+python -m unittest tests.test_all tests.test_numeric tests.test_ospp tests.test_ospp_proposals -v
+python -m analysis.build
 ```
 
-需要重新请求 Open-Meteo 时，单独运行 `python -m crawlers.weather`。成功后会更新两张天气表，复查旧数据时可以跳过这一步。
-
-## 教务处采集
-
-[试跑步骤和字段说明](统计/FZU/README.md) · [采集脚本](crawlers/fzu.py) · [离线测试](tests/test_fzu.py)
+- **教务分析**　运行 `python -m jupyterlab FZU_Analysis_2026.ipynb`，按顺序执行单元格，可用公开表重建九张图。
+- **天气数据**　只有需要更新两张 CSV 时才运行 `python -m crawlers.weather`。脚本在一次请求中获取 10 个小时变量和 5 个每日变量，并将总云量字段从 `cloud_cover` 改名为 `cloud_cover_total`。地点为北纬 26.05942°、东经 119.198°。

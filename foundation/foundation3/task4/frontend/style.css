@@ -9,13 +9,13 @@ header,.tools,footer{justify-content:space-between}
 header{height:92px}
 .brand{font-size:23px;font-weight:700;letter-spacing:-.9px}
 .date,footer,.empty p,form p{color:var(--muted);font-size:14px}
-.hero{border-radius:26px;overflow:hidden;background:#e6ecd6 url(landscape.svg) right center/auto 100% no-repeat;padding:34px 38px;color:#164334}
+.hero{border-radius:26px;overflow:hidden;background:#f3eee6 url(landscape.svg) right center/auto 100% no-repeat;padding:34px 38px;color:#303f47}
 .overline{font-size:11px;letter-spacing:2.5px;font-weight:700}
 h1{font-size:clamp(29px,4vw,38px);margin:10px 0 22px;letter-spacing:-1.5px}
 .progress{font-size:13px;font-weight:500}
-progress{appearance:none;border:none;height:7px;width:160px;background:#cad8bc;border-radius:5px;overflow:hidden}
-progress::-webkit-progress-bar{background:#cad8bc}
-progress::-webkit-progress-value{background:#23734e;border-radius:5px}
+progress{appearance:none;border:none;height:7px;width:160px;background:#d3d9cf;border-radius:5px;overflow:hidden}
+progress::-webkit-progress-bar{background:#d3d9cf}
+progress::-webkit-progress-value{background:#65877b;border-radius:5px}
 button,input,select{font:inherit;color:inherit}
 button,select,input[type=checkbox]{cursor:pointer}
 button{border:none;background:transparent;transition:.16s;padding:0}
